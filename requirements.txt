@@ -1,0 +1,24 @@
+# Core Dependencies for Building Materials Receiving & Inventory Verification System
+
+# Computer Vision & Object Detection
+ultralytics>=8.3.0
+opencv-python-headless>=4.8.0
+pillow>=10.0.0
+
+# Document AI / VLM / OCR
+google-genai>=0.1.0
+pydantic>=2.0.0
+
+# Data Manipulation & Matching
+numpy>=1.24.0
+pandas>=2.0.0
+rapidfuzz>=3.0.0
+
+# Interactive Dashboard / Prototype
+streamlit>=1.35.0
+
+# Development & Research Utilities
+matplotlib>=3.7.0
+tqdm>=4.65.0
+python-dotenv>=1.0.0
+
